@@ -1,0 +1,908 @@
+{
+  "synthetic_disclaimer": "100% synthetic cohort modeling official Art. 13 access titles (zero real students).",
+  "readiness_threshold": 60,
+  "critical_bottleneck_threshold": 45,
+  "simulated_bridge_gain_points": 20,
+  "students": [
+    {
+      "student_id": "STU-001",
+      "access_title": "DAM",
+      "baseline": {
+        "python": 74,
+        "sql": 87,
+        "stats": 47,
+        "linux_sys": 61
+      }
+    },
+    {
+      "student_id": "STU-002",
+      "access_title": "DAM",
+      "baseline": {
+        "python": 69,
+        "sql": 78,
+        "stats": 45,
+        "linux_sys": 63
+      }
+    },
+    {
+      "student_id": "STU-003",
+      "access_title": "DAM",
+      "baseline": {
+        "python": 60,
+        "sql": 87,
+        "stats": 49,
+        "linux_sys": 55
+      }
+    },
+    {
+      "student_id": "STU-004",
+      "access_title": "DAM",
+      "baseline": {
+        "python": 73,
+        "sql": 81,
+        "stats": 47,
+        "linux_sys": 65
+      }
+    },
+    {
+      "student_id": "STU-005",
+      "access_title": "DAM",
+      "baseline": {
+        "python": 73,
+        "sql": 80,
+        "stats": 45,
+        "linux_sys": 60
+      }
+    },
+    {
+      "student_id": "STU-006",
+      "access_title": "DAM",
+      "baseline": {
+        "python": 76,
+        "sql": 76,
+        "stats": 60,
+        "linux_sys": 54
+      }
+    },
+    {
+      "student_id": "STU-007",
+      "access_title": "DAM",
+      "baseline": {
+        "python": 66,
+        "sql": 74,
+        "stats": 53,
+        "linux_sys": 49
+      }
+    },
+    {
+      "student_id": "STU-008",
+      "access_title": "DAM",
+      "baseline": {
+        "python": 72,
+        "sql": 84,
+        "stats": 58,
+        "linux_sys": 50
+      }
+    },
+    {
+      "student_id": "STU-009",
+      "access_title": "DAM",
+      "baseline": {
+        "python": 74,
+        "sql": 71,
+        "stats": 47,
+        "linux_sys": 58
+      }
+    },
+    {
+      "student_id": "STU-010",
+      "access_title": "DAM",
+      "baseline": {
+        "python": 67,
+        "sql": 70,
+        "stats": 51,
+        "linux_sys": 49
+      }
+    },
+    {
+      "student_id": "STU-011",
+      "access_title": "DAM",
+      "baseline": {
+        "python": 74,
+        "sql": 78,
+        "stats": 57,
+        "linux_sys": 48
+      }
+    },
+    {
+      "student_id": "STU-012",
+      "access_title": "DAM",
+      "baseline": {
+        "python": 72,
+        "sql": 73,
+        "stats": 44,
+        "linux_sys": 60
+      }
+    },
+    {
+      "student_id": "STU-013",
+      "access_title": "DAM",
+      "baseline": {
+        "python": 75,
+        "sql": 79,
+        "stats": 51,
+        "linux_sys": 52
+      }
+    },
+    {
+      "student_id": "STU-014",
+      "access_title": "DAM",
+      "baseline": {
+        "python": 73,
+        "sql": 78,
+        "stats": 54,
+        "linux_sys": 53
+      }
+    },
+    {
+      "student_id": "STU-015",
+      "access_title": "DAM",
+      "baseline": {
+        "python": 68,
+        "sql": 71,
+        "stats": 57,
+        "linux_sys": 48
+      }
+    },
+    {
+      "student_id": "STU-016",
+      "access_title": "DAW",
+      "baseline": {
+        "python": 65,
+        "sql": 71,
+        "stats": 57,
+        "linux_sys": 60
+      }
+    },
+    {
+      "student_id": "STU-017",
+      "access_title": "DAW",
+      "baseline": {
+        "python": 69,
+        "sql": 78,
+        "stats": 58,
+        "linux_sys": 49
+      }
+    },
+    {
+      "student_id": "STU-018",
+      "access_title": "DAW",
+      "baseline": {
+        "python": 61,
+        "sql": 79,
+        "stats": 41,
+        "linux_sys": 59
+      }
+    },
+    {
+      "student_id": "STU-019",
+      "access_title": "DAW",
+      "baseline": {
+        "python": 57,
+        "sql": 73,
+        "stats": 47,
+        "linux_sys": 53
+      }
+    },
+    {
+      "student_id": "STU-020",
+      "access_title": "DAW",
+      "baseline": {
+        "python": 71,
+        "sql": 85,
+        "stats": 46,
+        "linux_sys": 58
+      }
+    },
+    {
+      "student_id": "STU-021",
+      "access_title": "DAW",
+      "baseline": {
+        "python": 66,
+        "sql": 81,
+        "stats": 44,
+        "linux_sys": 48
+      }
+    },
+    {
+      "student_id": "STU-022",
+      "access_title": "DAW",
+      "baseline": {
+        "python": 68,
+        "sql": 71,
+        "stats": 59,
+        "linux_sys": 57
+      }
+    },
+    {
+      "student_id": "STU-023",
+      "access_title": "DAW",
+      "baseline": {
+        "python": 56,
+        "sql": 75,
+        "stats": 49,
+        "linux_sys": 50
+      }
+    },
+    {
+      "student_id": "STU-024",
+      "access_title": "DAW",
+      "baseline": {
+        "python": 68,
+        "sql": 84,
+        "stats": 54,
+        "linux_sys": 61
+      }
+    },
+    {
+      "student_id": "STU-025",
+      "access_title": "DAW",
+      "baseline": {
+        "python": 72,
+        "sql": 78,
+        "stats": 47,
+        "linux_sys": 57
+      }
+    },
+    {
+      "student_id": "STU-026",
+      "access_title": "DAW",
+      "baseline": {
+        "python": 70,
+        "sql": 67,
+        "stats": 43,
+        "linux_sys": 62
+      }
+    },
+    {
+      "student_id": "STU-027",
+      "access_title": "DAW",
+      "baseline": {
+        "python": 61,
+        "sql": 70,
+        "stats": 41,
+        "linux_sys": 47
+      }
+    },
+    {
+      "student_id": "STU-028",
+      "access_title": "DAW",
+      "baseline": {
+        "python": 64,
+        "sql": 81,
+        "stats": 56,
+        "linux_sys": 50
+      }
+    },
+    {
+      "student_id": "STU-029",
+      "access_title": "DAW",
+      "baseline": {
+        "python": 68,
+        "sql": 67,
+        "stats": 55,
+        "linux_sys": 63
+      }
+    },
+    {
+      "student_id": "STU-030",
+      "access_title": "DAW",
+      "baseline": {
+        "python": 67,
+        "sql": 82,
+        "stats": 43,
+        "linux_sys": 54
+      }
+    },
+    {
+      "student_id": "STU-031",
+      "access_title": "ASIR",
+      "baseline": {
+        "python": 46,
+        "sql": 81,
+        "stats": 50,
+        "linux_sys": 79
+      }
+    },
+    {
+      "student_id": "STU-032",
+      "access_title": "ASIR",
+      "baseline": {
+        "python": 56,
+        "sql": 68,
+        "stats": 58,
+        "linux_sys": 82
+      }
+    },
+    {
+      "student_id": "STU-033",
+      "access_title": "ASIR",
+      "baseline": {
+        "python": 48,
+        "sql": 68,
+        "stats": 48,
+        "linux_sys": 79
+      }
+    },
+    {
+      "student_id": "STU-034",
+      "access_title": "ASIR",
+      "baseline": {
+        "python": 49,
+        "sql": 76,
+        "stats": 52,
+        "linux_sys": 86
+      }
+    },
+    {
+      "student_id": "STU-035",
+      "access_title": "ASIR",
+      "baseline": {
+        "python": 49,
+        "sql": 77,
+        "stats": 56,
+        "linux_sys": 79
+      }
+    },
+    {
+      "student_id": "STU-036",
+      "access_title": "ASIR",
+      "baseline": {
+        "python": 53,
+        "sql": 71,
+        "stats": 46,
+        "linux_sys": 78
+      }
+    },
+    {
+      "student_id": "STU-037",
+      "access_title": "ASIR",
+      "baseline": {
+        "python": 55,
+        "sql": 75,
+        "stats": 45,
+        "linux_sys": 77
+      }
+    },
+    {
+      "student_id": "STU-038",
+      "access_title": "ASIR",
+      "baseline": {
+        "python": 56,
+        "sql": 66,
+        "stats": 56,
+        "linux_sys": 95
+      }
+    },
+    {
+      "student_id": "STU-039",
+      "access_title": "ASIR",
+      "baseline": {
+        "python": 44,
+        "sql": 70,
+        "stats": 42,
+        "linux_sys": 79
+      }
+    },
+    {
+      "student_id": "STU-040",
+      "access_title": "ASIR",
+      "baseline": {
+        "python": 43,
+        "sql": 75,
+        "stats": 58,
+        "linux_sys": 91
+      }
+    },
+    {
+      "student_id": "STU-041",
+      "access_title": "ASIR",
+      "baseline": {
+        "python": 49,
+        "sql": 72,
+        "stats": 49,
+        "linux_sys": 91
+      }
+    },
+    {
+      "student_id": "STU-042",
+      "access_title": "ASIR",
+      "baseline": {
+        "python": 50,
+        "sql": 68,
+        "stats": 56,
+        "linux_sys": 79
+      }
+    },
+    {
+      "student_id": "STU-043",
+      "access_title": "ASIR",
+      "baseline": {
+        "python": 44,
+        "sql": 76,
+        "stats": 56,
+        "linux_sys": 84
+      }
+    },
+    {
+      "student_id": "STU-044",
+      "access_title": "ASIR",
+      "baseline": {
+        "python": 49,
+        "sql": 65,
+        "stats": 55,
+        "linux_sys": 91
+      }
+    },
+    {
+      "student_id": "STU-045",
+      "access_title": "ASIR",
+      "baseline": {
+        "python": 56,
+        "sql": 72,
+        "stats": 41,
+        "linux_sys": 90
+      }
+    },
+    {
+      "student_id": "STU-046",
+      "access_title": "STI",
+      "baseline": {
+        "python": 54,
+        "sql": 50,
+        "stats": 59,
+        "linux_sys": 79
+      }
+    },
+    {
+      "student_id": "STU-047",
+      "access_title": "STI",
+      "baseline": {
+        "python": 48,
+        "sql": 45,
+        "stats": 51,
+        "linux_sys": 64
+      }
+    },
+    {
+      "student_id": "STU-048",
+      "access_title": "STI",
+      "baseline": {
+        "python": 50,
+        "sql": 44,
+        "stats": 51,
+        "linux_sys": 72
+      }
+    },
+    {
+      "student_id": "STU-049",
+      "access_title": "STI",
+      "baseline": {
+        "python": 44,
+        "sql": 53,
+        "stats": 54,
+        "linux_sys": 70
+      }
+    },
+    {
+      "student_id": "STU-050",
+      "access_title": "STI",
+      "baseline": {
+        "python": 38,
+        "sql": 54,
+        "stats": 61,
+        "linux_sys": 74
+      }
+    },
+    {
+      "student_id": "STU-051",
+      "access_title": "STI",
+      "baseline": {
+        "python": 48,
+        "sql": 45,
+        "stats": 49,
+        "linux_sys": 74
+      }
+    },
+    {
+      "student_id": "STU-052",
+      "access_title": "STI",
+      "baseline": {
+        "python": 54,
+        "sql": 59,
+        "stats": 65,
+        "linux_sys": 66
+      }
+    },
+    {
+      "student_id": "STU-053",
+      "access_title": "STI",
+      "baseline": {
+        "python": 53,
+        "sql": 54,
+        "stats": 51,
+        "linux_sys": 68
+      }
+    },
+    {
+      "student_id": "STU-054",
+      "access_title": "STI",
+      "baseline": {
+        "python": 44,
+        "sql": 43,
+        "stats": 65,
+        "linux_sys": 80
+      }
+    },
+    {
+      "student_id": "STU-055",
+      "access_title": "STI",
+      "baseline": {
+        "python": 39,
+        "sql": 58,
+        "stats": 63,
+        "linux_sys": 79
+      }
+    },
+    {
+      "student_id": "STU-056",
+      "access_title": "STI",
+      "baseline": {
+        "python": 49,
+        "sql": 42,
+        "stats": 51,
+        "linux_sys": 70
+      }
+    },
+    {
+      "student_id": "STU-057",
+      "access_title": "STI",
+      "baseline": {
+        "python": 42,
+        "sql": 44,
+        "stats": 61,
+        "linux_sys": 78
+      }
+    },
+    {
+      "student_id": "STU-058",
+      "access_title": "STI",
+      "baseline": {
+        "python": 38,
+        "sql": 43,
+        "stats": 55,
+        "linux_sys": 67
+      }
+    },
+    {
+      "student_id": "STU-059",
+      "access_title": "STI",
+      "baseline": {
+        "python": 54,
+        "sql": 46,
+        "stats": 54,
+        "linux_sys": 79
+      }
+    },
+    {
+      "student_id": "STU-060",
+      "access_title": "STI",
+      "baseline": {
+        "python": 50,
+        "sql": 46,
+        "stats": 47,
+        "linux_sys": 73
+      }
+    },
+    {
+      "student_id": "STU-061",
+      "access_title": "Mecatrónica Industrial",
+      "baseline": {
+        "python": 36,
+        "sql": 42,
+        "stats": 57,
+        "linux_sys": 49
+      }
+    },
+    {
+      "student_id": "STU-062",
+      "access_title": "Mecatrónica Industrial",
+      "baseline": {
+        "python": 39,
+        "sql": 49,
+        "stats": 59,
+        "linux_sys": 53
+      }
+    },
+    {
+      "student_id": "STU-063",
+      "access_title": "Mecatrónica Industrial",
+      "baseline": {
+        "python": 50,
+        "sql": 50,
+        "stats": 55,
+        "linux_sys": 49
+      }
+    },
+    {
+      "student_id": "STU-064",
+      "access_title": "Mecatrónica Industrial",
+      "baseline": {
+        "python": 41,
+        "sql": 36,
+        "stats": 60,
+        "linux_sys": 51
+      }
+    },
+    {
+      "student_id": "STU-065",
+      "access_title": "Mecatrónica Industrial",
+      "baseline": {
+        "python": 47,
+        "sql": 44,
+        "stats": 64,
+        "linux_sys": 52
+      }
+    },
+    {
+      "student_id": "STU-066",
+      "access_title": "Mecatrónica Industrial",
+      "baseline": {
+        "python": 34,
+        "sql": 46,
+        "stats": 61,
+        "linux_sys": 44
+      }
+    },
+    {
+      "student_id": "STU-067",
+      "access_title": "Mecatrónica Industrial",
+      "baseline": {
+        "python": 37,
+        "sql": 36,
+        "stats": 64,
+        "linux_sys": 60
+      }
+    },
+    {
+      "student_id": "STU-068",
+      "access_title": "Mecatrónica Industrial",
+      "baseline": {
+        "python": 33,
+        "sql": 45,
+        "stats": 54,
+        "linux_sys": 47
+      }
+    },
+    {
+      "student_id": "STU-069",
+      "access_title": "Mecatrónica Industrial",
+      "baseline": {
+        "python": 49,
+        "sql": 38,
+        "stats": 66,
+        "linux_sys": 53
+      }
+    },
+    {
+      "student_id": "STU-070",
+      "access_title": "Mecatrónica Industrial",
+      "baseline": {
+        "python": 34,
+        "sql": 36,
+        "stats": 69,
+        "linux_sys": 43
+      }
+    },
+    {
+      "student_id": "STU-071",
+      "access_title": "Mecatrónica Industrial",
+      "baseline": {
+        "python": 40,
+        "sql": 49,
+        "stats": 57,
+        "linux_sys": 57
+      }
+    },
+    {
+      "student_id": "STU-072",
+      "access_title": "Mecatrónica Industrial",
+      "baseline": {
+        "python": 45,
+        "sql": 36,
+        "stats": 61,
+        "linux_sys": 48
+      }
+    },
+    {
+      "student_id": "STU-073",
+      "access_title": "Mecatrónica Industrial",
+      "baseline": {
+        "python": 41,
+        "sql": 47,
+        "stats": 64,
+        "linux_sys": 50
+      }
+    },
+    {
+      "student_id": "STU-074",
+      "access_title": "Mecatrónica Industrial",
+      "baseline": {
+        "python": 45,
+        "sql": 46,
+        "stats": 64,
+        "linux_sys": 50
+      }
+    },
+    {
+      "student_id": "STU-075",
+      "access_title": "Mecatrónica Industrial",
+      "baseline": {
+        "python": 37,
+        "sql": 48,
+        "stats": 68,
+        "linux_sys": 61
+      }
+    },
+    {
+      "student_id": "STU-076",
+      "access_title": "Automatización y Robótica Industrial",
+      "baseline": {
+        "python": 45,
+        "sql": 53,
+        "stats": 73,
+        "linux_sys": 48
+      }
+    },
+    {
+      "student_id": "STU-077",
+      "access_title": "Automatización y Robótica Industrial",
+      "baseline": {
+        "python": 56,
+        "sql": 38,
+        "stats": 64,
+        "linux_sys": 54
+      }
+    },
+    {
+      "student_id": "STU-078",
+      "access_title": "Automatización y Robótica Industrial",
+      "baseline": {
+        "python": 53,
+        "sql": 40,
+        "stats": 73,
+        "linux_sys": 63
+      }
+    },
+    {
+      "student_id": "STU-079",
+      "access_title": "Automatización y Robótica Industrial",
+      "baseline": {
+        "python": 47,
+        "sql": 50,
+        "stats": 57,
+        "linux_sys": 61
+      }
+    },
+    {
+      "student_id": "STU-080",
+      "access_title": "Automatización y Robótica Industrial",
+      "baseline": {
+        "python": 54,
+        "sql": 51,
+        "stats": 64,
+        "linux_sys": 54
+      }
+    },
+    {
+      "student_id": "STU-081",
+      "access_title": "Automatización y Robótica Industrial",
+      "baseline": {
+        "python": 39,
+        "sql": 39,
+        "stats": 65,
+        "linux_sys": 62
+      }
+    },
+    {
+      "student_id": "STU-082",
+      "access_title": "Automatización y Robótica Industrial",
+      "baseline": {
+        "python": 41,
+        "sql": 43,
+        "stats": 61,
+        "linux_sys": 60
+      }
+    },
+    {
+      "student_id": "STU-083",
+      "access_title": "Automatización y Robótica Industrial",
+      "baseline": {
+        "python": 46,
+        "sql": 48,
+        "stats": 57,
+        "linux_sys": 48
+      }
+    },
+    {
+      "student_id": "STU-084",
+      "access_title": "Automatización y Robótica Industrial",
+      "baseline": {
+        "python": 52,
+        "sql": 50,
+        "stats": 58,
+        "linux_sys": 48
+      }
+    },
+    {
+      "student_id": "STU-085",
+      "access_title": "Automatización y Robótica Industrial",
+      "baseline": {
+        "python": 42,
+        "sql": 52,
+        "stats": 63,
+        "linux_sys": 59
+      }
+    },
+    {
+      "student_id": "STU-086",
+      "access_title": "Automatización y Robótica Industrial",
+      "baseline": {
+        "python": 55,
+        "sql": 50,
+        "stats": 61,
+        "linux_sys": 54
+      }
+    },
+    {
+      "student_id": "STU-087",
+      "access_title": "Automatización y Robótica Industrial",
+      "baseline": {
+        "python": 42,
+        "sql": 49,
+        "stats": 67,
+        "linux_sys": 62
+      }
+    },
+    {
+      "student_id": "STU-088",
+      "access_title": "Automatización y Robótica Industrial",
+      "baseline": {
+        "python": 55,
+        "sql": 40,
+        "stats": 56,
+        "linux_sys": 52
+      }
+    },
+    {
+      "student_id": "STU-089",
+      "access_title": "Automatización y Robótica Industrial",
+      "baseline": {
+        "python": 48,
+        "sql": 39,
+        "stats": 56,
+        "linux_sys": 58
+      }
+    },
+    {
+      "student_id": "STU-090",
+      "access_title": "Automatización y Robótica Industrial",
+      "baseline": {
+        "python": 38,
+        "sql": 54,
+        "stats": 69,
+        "linux_sys": 51
+      }
+    }
+  ]
+}

@@ -1,0 +1,973 @@
+{
+  "synthetic_disclaimer": "100% synthetic annual 600h coordination schedules (seed=20261215).",
+  "boe_reference": {
+    "5071": {
+      "name": "Modelos de Inteligencia Artificial",
+      "ects": 4,
+      "min_hours": 40,
+      "ra_count": 6
+    },
+    "5072": {
+      "name": "Sistemas de Aprendizaje Automático",
+      "ects": 5,
+      "min_hours": 50,
+      "ra_count": 6
+    },
+    "5073": {
+      "name": "Programación de Inteligencia Artificial",
+      "ects": 12,
+      "min_hours": 110,
+      "ra_count": 4
+    },
+    "5074": {
+      "name": "Sistemas de Big Data",
+      "ects": 6,
+      "min_hours": 55,
+      "ra_count": 4
+    },
+    "5075": {
+      "name": "Big Data aplicado",
+      "ects": 8,
+      "min_hours": 75,
+      "ra_count": 5
+    }
+  },
+  "plans": [
+    {
+      "plan_id": "PLAN-DEF-11",
+      "total_target_hours": 600,
+      "max_term_lab_hours": 220,
+      "modules": {
+        "5071": {
+          "hours": 75,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5073": {
+          "hours": 185,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5074": {
+          "hours": 100,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5072": {
+          "hours": 115,
+          "term_start": 2,
+          "term_end": 3
+        },
+        "5075": {
+          "hours": 125,
+          "term_start": 2,
+          "term_end": 3
+        }
+      },
+      "term_hours": {
+        "T1": 160,
+        "T2": 255,
+        "T3": 185
+      },
+      "is_valid_expected": false,
+      "defect_type": "term_lab_overload"
+    },
+    {
+      "plan_id": "PLAN-OK-07",
+      "total_target_hours": 600,
+      "max_term_lab_hours": 220,
+      "modules": {
+        "5071": {
+          "hours": 75,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5073": {
+          "hours": 185,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5074": {
+          "hours": 100,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5072": {
+          "hours": 115,
+          "term_start": 2,
+          "term_end": 3
+        },
+        "5075": {
+          "hours": 125,
+          "term_start": 2,
+          "term_end": 3
+        }
+      },
+      "term_hours": {
+        "T1": 180,
+        "T2": 215,
+        "T3": 205
+      },
+      "is_valid_expected": true,
+      "defect_type": "clean"
+    },
+    {
+      "plan_id": "PLAN-OK-03",
+      "total_target_hours": 600,
+      "max_term_lab_hours": 220,
+      "modules": {
+        "5071": {
+          "hours": 75,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5073": {
+          "hours": 185,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5074": {
+          "hours": 100,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5072": {
+          "hours": 115,
+          "term_start": 2,
+          "term_end": 3
+        },
+        "5075": {
+          "hours": 125,
+          "term_start": 2,
+          "term_end": 3
+        }
+      },
+      "term_hours": {
+        "T1": 180,
+        "T2": 215,
+        "T3": 205
+      },
+      "is_valid_expected": true,
+      "defect_type": "clean"
+    },
+    {
+      "plan_id": "PLAN-DEF-10",
+      "total_target_hours": 600,
+      "max_term_lab_hours": 220,
+      "modules": {
+        "5071": {
+          "hours": 75,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5073": {
+          "hours": 185,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5074": {
+          "hours": 100,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5072": {
+          "hours": 115,
+          "term_start": 2,
+          "term_end": 3
+        },
+        "5075": {
+          "hours": 125,
+          "term_start": 2,
+          "term_end": 3
+        }
+      },
+      "term_hours": {
+        "T1": 260,
+        "T2": 180,
+        "T3": 160
+      },
+      "is_valid_expected": false,
+      "defect_type": "term_lab_overload"
+    },
+    {
+      "plan_id": "PLAN-OK-10",
+      "total_target_hours": 600,
+      "max_term_lab_hours": 220,
+      "modules": {
+        "5071": {
+          "hours": 75,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5073": {
+          "hours": 185,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5074": {
+          "hours": 100,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5072": {
+          "hours": 115,
+          "term_start": 2,
+          "term_end": 3
+        },
+        "5075": {
+          "hours": 125,
+          "term_start": 2,
+          "term_end": 3
+        }
+      },
+      "term_hours": {
+        "T1": 180,
+        "T2": 215,
+        "T3": 205
+      },
+      "is_valid_expected": true,
+      "defect_type": "clean"
+    },
+    {
+      "plan_id": "PLAN-OK-06",
+      "total_target_hours": 600,
+      "max_term_lab_hours": 220,
+      "modules": {
+        "5071": {
+          "hours": 75,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5073": {
+          "hours": 185,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5074": {
+          "hours": 100,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5072": {
+          "hours": 115,
+          "term_start": 2,
+          "term_end": 3
+        },
+        "5075": {
+          "hours": 125,
+          "term_start": 2,
+          "term_end": 3
+        }
+      },
+      "term_hours": {
+        "T1": 180,
+        "T2": 215,
+        "T3": 205
+      },
+      "is_valid_expected": true,
+      "defect_type": "clean"
+    },
+    {
+      "plan_id": "PLAN-DEF-06",
+      "total_target_hours": 600,
+      "max_term_lab_hours": 220,
+      "modules": {
+        "5071": {
+          "hours": 75,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5073": {
+          "hours": 185,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5074": {
+          "hours": 100,
+          "term_start": 2,
+          "term_end": 2
+        },
+        "5072": {
+          "hours": 115,
+          "term_start": 2,
+          "term_end": 3
+        },
+        "5075": {
+          "hours": 125,
+          "term_start": 1,
+          "term_end": 3
+        }
+      },
+      "term_hours": {
+        "T1": 180,
+        "T2": 215,
+        "T3": 205
+      },
+      "is_valid_expected": false,
+      "defect_type": "dag_prereq_violation"
+    },
+    {
+      "plan_id": "PLAN-OK-01",
+      "total_target_hours": 600,
+      "max_term_lab_hours": 220,
+      "modules": {
+        "5071": {
+          "hours": 75,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5073": {
+          "hours": 185,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5074": {
+          "hours": 100,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5072": {
+          "hours": 115,
+          "term_start": 2,
+          "term_end": 3
+        },
+        "5075": {
+          "hours": 125,
+          "term_start": 2,
+          "term_end": 3
+        }
+      },
+      "term_hours": {
+        "T1": 180,
+        "T2": 215,
+        "T3": 205
+      },
+      "is_valid_expected": true,
+      "defect_type": "clean"
+    },
+    {
+      "plan_id": "PLAN-DEF-12",
+      "total_target_hours": 600,
+      "max_term_lab_hours": 220,
+      "modules": {
+        "5071": {
+          "hours": 75,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5073": {
+          "hours": 185,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5074": {
+          "hours": 100,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5072": {
+          "hours": 115,
+          "term_start": 2,
+          "term_end": 3
+        },
+        "5075": {
+          "hours": 125,
+          "term_start": 2,
+          "term_end": 3
+        }
+      },
+      "term_hours": {
+        "T1": 170,
+        "T2": 180,
+        "T3": 250
+      },
+      "is_valid_expected": false,
+      "defect_type": "term_lab_overload"
+    },
+    {
+      "plan_id": "PLAN-DEF-01",
+      "total_target_hours": 600,
+      "max_term_lab_hours": 220,
+      "modules": {
+        "5071": {
+          "hours": 75,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5073": {
+          "hours": 145,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5074": {
+          "hours": 100,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5072": {
+          "hours": 115,
+          "term_start": 2,
+          "term_end": 3
+        },
+        "5075": {
+          "hours": 125,
+          "term_start": 2,
+          "term_end": 3
+        }
+      },
+      "term_hours": {
+        "T1": 180,
+        "T2": 190,
+        "T3": 190
+      },
+      "is_valid_expected": false,
+      "defect_type": "bad_total_hours"
+    },
+    {
+      "plan_id": "PLAN-DEF-03",
+      "total_target_hours": 600,
+      "max_term_lab_hours": 220,
+      "modules": {
+        "5071": {
+          "hours": 170,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5073": {
+          "hours": 90,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5074": {
+          "hours": 100,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5072": {
+          "hours": 115,
+          "term_start": 2,
+          "term_end": 3
+        },
+        "5075": {
+          "hours": 125,
+          "term_start": 2,
+          "term_end": 3
+        }
+      },
+      "term_hours": {
+        "T1": 180,
+        "T2": 215,
+        "T3": 205
+      },
+      "is_valid_expected": false,
+      "defect_type": "below_boe_module_minimum"
+    },
+    {
+      "plan_id": "PLAN-DEF-07",
+      "total_target_hours": 600,
+      "max_term_lab_hours": 220,
+      "modules": {
+        "5071": {
+          "hours": 75,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5073": {
+          "hours": 185,
+          "term_start": 2,
+          "term_end": 2
+        },
+        "5074": {
+          "hours": 100,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5072": {
+          "hours": 115,
+          "term_start": 1,
+          "term_end": 3
+        },
+        "5075": {
+          "hours": 125,
+          "term_start": 2,
+          "term_end": 3
+        }
+      },
+      "term_hours": {
+        "T1": 180,
+        "T2": 215,
+        "T3": 205
+      },
+      "is_valid_expected": false,
+      "defect_type": "dag_prereq_violation"
+    },
+    {
+      "plan_id": "PLAN-DEF-09",
+      "total_target_hours": 600,
+      "max_term_lab_hours": 220,
+      "modules": {
+        "5071": {
+          "hours": 75,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5073": {
+          "hours": 185,
+          "term_start": 3,
+          "term_end": 2
+        },
+        "5074": {
+          "hours": 100,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5072": {
+          "hours": 115,
+          "term_start": 1,
+          "term_end": 3
+        },
+        "5075": {
+          "hours": 125,
+          "term_start": 2,
+          "term_end": 3
+        }
+      },
+      "term_hours": {
+        "T1": 180,
+        "T2": 215,
+        "T3": 205
+      },
+      "is_valid_expected": false,
+      "defect_type": "dag_prereq_violation"
+    },
+    {
+      "plan_id": "PLAN-OK-02",
+      "total_target_hours": 600,
+      "max_term_lab_hours": 220,
+      "modules": {
+        "5071": {
+          "hours": 75,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5073": {
+          "hours": 185,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5074": {
+          "hours": 100,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5072": {
+          "hours": 115,
+          "term_start": 2,
+          "term_end": 3
+        },
+        "5075": {
+          "hours": 125,
+          "term_start": 2,
+          "term_end": 3
+        }
+      },
+      "term_hours": {
+        "T1": 180,
+        "T2": 215,
+        "T3": 205
+      },
+      "is_valid_expected": true,
+      "defect_type": "clean"
+    },
+    {
+      "plan_id": "PLAN-DEF-02",
+      "total_target_hours": 600,
+      "max_term_lab_hours": 220,
+      "modules": {
+        "5071": {
+          "hours": 75,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5073": {
+          "hours": 185,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5074": {
+          "hours": 100,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5072": {
+          "hours": 115,
+          "term_start": 2,
+          "term_end": 3
+        },
+        "5075": {
+          "hours": 145,
+          "term_start": 2,
+          "term_end": 3
+        }
+      },
+      "term_hours": {
+        "T1": 210,
+        "T2": 210,
+        "T3": 200
+      },
+      "is_valid_expected": false,
+      "defect_type": "bad_total_hours"
+    },
+    {
+      "plan_id": "PLAN-OK-08",
+      "total_target_hours": 600,
+      "max_term_lab_hours": 220,
+      "modules": {
+        "5071": {
+          "hours": 75,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5073": {
+          "hours": 185,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5074": {
+          "hours": 100,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5072": {
+          "hours": 115,
+          "term_start": 2,
+          "term_end": 3
+        },
+        "5075": {
+          "hours": 125,
+          "term_start": 2,
+          "term_end": 3
+        }
+      },
+      "term_hours": {
+        "T1": 180,
+        "T2": 215,
+        "T3": 205
+      },
+      "is_valid_expected": true,
+      "defect_type": "clean"
+    },
+    {
+      "plan_id": "PLAN-OK-05",
+      "total_target_hours": 600,
+      "max_term_lab_hours": 220,
+      "modules": {
+        "5071": {
+          "hours": 75,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5073": {
+          "hours": 185,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5074": {
+          "hours": 100,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5072": {
+          "hours": 115,
+          "term_start": 2,
+          "term_end": 3
+        },
+        "5075": {
+          "hours": 125,
+          "term_start": 2,
+          "term_end": 3
+        }
+      },
+      "term_hours": {
+        "T1": 180,
+        "T2": 215,
+        "T3": 205
+      },
+      "is_valid_expected": true,
+      "defect_type": "clean"
+    },
+    {
+      "plan_id": "PLAN-OK-11",
+      "total_target_hours": 600,
+      "max_term_lab_hours": 220,
+      "modules": {
+        "5071": {
+          "hours": 75,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5073": {
+          "hours": 185,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5074": {
+          "hours": 100,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5072": {
+          "hours": 115,
+          "term_start": 2,
+          "term_end": 3
+        },
+        "5075": {
+          "hours": 125,
+          "term_start": 2,
+          "term_end": 3
+        }
+      },
+      "term_hours": {
+        "T1": 180,
+        "T2": 215,
+        "T3": 205
+      },
+      "is_valid_expected": true,
+      "defect_type": "clean"
+    },
+    {
+      "plan_id": "PLAN-DEF-08",
+      "total_target_hours": 600,
+      "max_term_lab_hours": 220,
+      "modules": {
+        "5071": {
+          "hours": 75,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5073": {
+          "hours": 185,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5074": {
+          "hours": 100,
+          "term_start": 3,
+          "term_end": 2
+        },
+        "5072": {
+          "hours": 115,
+          "term_start": 2,
+          "term_end": 3
+        },
+        "5075": {
+          "hours": 125,
+          "term_start": 1,
+          "term_end": 3
+        }
+      },
+      "term_hours": {
+        "T1": 180,
+        "T2": 215,
+        "T3": 205
+      },
+      "is_valid_expected": false,
+      "defect_type": "dag_prereq_violation"
+    },
+    {
+      "plan_id": "PLAN-DEF-05",
+      "total_target_hours": 600,
+      "max_term_lab_hours": 220,
+      "modules": {
+        "5071": {
+          "hours": 75,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5073": {
+          "hours": 260,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5074": {
+          "hours": 100,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5072": {
+          "hours": 40,
+          "term_start": 2,
+          "term_end": 3
+        },
+        "5075": {
+          "hours": 125,
+          "term_start": 2,
+          "term_end": 3
+        }
+      },
+      "term_hours": {
+        "T1": 180,
+        "T2": 215,
+        "T3": 205
+      },
+      "is_valid_expected": false,
+      "defect_type": "below_boe_module_minimum"
+    },
+    {
+      "plan_id": "PLAN-OK-09",
+      "total_target_hours": 600,
+      "max_term_lab_hours": 220,
+      "modules": {
+        "5071": {
+          "hours": 75,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5073": {
+          "hours": 185,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5074": {
+          "hours": 100,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5072": {
+          "hours": 115,
+          "term_start": 2,
+          "term_end": 3
+        },
+        "5075": {
+          "hours": 125,
+          "term_start": 2,
+          "term_end": 3
+        }
+      },
+      "term_hours": {
+        "T1": 180,
+        "T2": 215,
+        "T3": 205
+      },
+      "is_valid_expected": true,
+      "defect_type": "clean"
+    },
+    {
+      "plan_id": "PLAN-DEF-04",
+      "total_target_hours": 600,
+      "max_term_lab_hours": 220,
+      "modules": {
+        "5071": {
+          "hours": 75,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5073": {
+          "hours": 185,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5074": {
+          "hours": 165,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5072": {
+          "hours": 115,
+          "term_start": 2,
+          "term_end": 3
+        },
+        "5075": {
+          "hours": 60,
+          "term_start": 2,
+          "term_end": 3
+        }
+      },
+      "term_hours": {
+        "T1": 180,
+        "T2": 215,
+        "T3": 205
+      },
+      "is_valid_expected": false,
+      "defect_type": "below_boe_module_minimum"
+    },
+    {
+      "plan_id": "PLAN-OK-04",
+      "total_target_hours": 600,
+      "max_term_lab_hours": 220,
+      "modules": {
+        "5071": {
+          "hours": 75,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5073": {
+          "hours": 185,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5074": {
+          "hours": 100,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5072": {
+          "hours": 115,
+          "term_start": 2,
+          "term_end": 3
+        },
+        "5075": {
+          "hours": 125,
+          "term_start": 2,
+          "term_end": 3
+        }
+      },
+      "term_hours": {
+        "T1": 180,
+        "T2": 215,
+        "T3": 205
+      },
+      "is_valid_expected": true,
+      "defect_type": "clean"
+    },
+    {
+      "plan_id": "PLAN-OK-12",
+      "total_target_hours": 600,
+      "max_term_lab_hours": 220,
+      "modules": {
+        "5071": {
+          "hours": 75,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5073": {
+          "hours": 185,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5074": {
+          "hours": 100,
+          "term_start": 1,
+          "term_end": 2
+        },
+        "5072": {
+          "hours": 115,
+          "term_start": 2,
+          "term_end": 3
+        },
+        "5075": {
+          "hours": 125,
+          "term_start": 2,
+          "term_end": 3
+        }
+      },
+      "term_hours": {
+        "T1": 180,
+        "T2": 215,
+        "T3": 205
+      },
+      "is_valid_expected": true,
+      "defect_type": "clean"
+    }
+  ]
+}

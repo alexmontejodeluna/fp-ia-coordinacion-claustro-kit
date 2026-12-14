@@ -1,0 +1,321 @@
+{
+  "synthetic_disclaimer": "100% synthetic department module syllabi (seed=20261215).",
+  "min_supervised_oral_pct": 30,
+  "syllabi": [
+    {
+      "syllabus_id": "SYL-OK-07",
+      "module_code": "5072",
+      "required_ra_count": 6,
+      "covered_ras": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "practical_pct": 60,
+      "oral_and_supervised_pct": 40,
+      "is_valid_expected": true,
+      "defect_type": "clean"
+    },
+    {
+      "syllabus_id": "SYL-OK-05",
+      "module_code": "5075",
+      "required_ra_count": 5,
+      "covered_ras": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "practical_pct": 60,
+      "oral_and_supervised_pct": 40,
+      "is_valid_expected": true,
+      "defect_type": "clean"
+    },
+    {
+      "syllabus_id": "SYL-OK-02",
+      "module_code": "5072",
+      "required_ra_count": 6,
+      "covered_ras": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "practical_pct": 60,
+      "oral_and_supervised_pct": 40,
+      "is_valid_expected": true,
+      "defect_type": "clean"
+    },
+    {
+      "syllabus_id": "SYL-DEF-07",
+      "module_code": "5073",
+      "required_ra_count": 4,
+      "covered_ras": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "practical_pct": 85,
+      "oral_and_supervised_pct": 15,
+      "is_valid_expected": false,
+      "defect_type": "insufficient_supervised_oral"
+    },
+    {
+      "syllabus_id": "SYL-DEF-09",
+      "module_code": "5075",
+      "required_ra_count": 5,
+      "covered_ras": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "practical_pct": 90,
+      "oral_and_supervised_pct": 10,
+      "is_valid_expected": false,
+      "defect_type": "insufficient_supervised_oral"
+    },
+    {
+      "syllabus_id": "SYL-DEF-04",
+      "module_code": "5075",
+      "required_ra_count": 5,
+      "covered_ras": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "practical_pct": 60,
+      "oral_and_supervised_pct": 40,
+      "is_valid_expected": false,
+      "defect_type": "missing_boe_ras"
+    },
+    {
+      "syllabus_id": "SYL-DEF-05",
+      "module_code": "5071",
+      "required_ra_count": 6,
+      "covered_ras": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "practical_pct": 60,
+      "oral_and_supervised_pct": 40,
+      "is_valid_expected": false,
+      "defect_type": "missing_boe_ras"
+    },
+    {
+      "syllabus_id": "SYL-OK-04",
+      "module_code": "5074",
+      "required_ra_count": 4,
+      "covered_ras": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "practical_pct": 60,
+      "oral_and_supervised_pct": 40,
+      "is_valid_expected": true,
+      "defect_type": "clean"
+    },
+    {
+      "syllabus_id": "SYL-OK-08",
+      "module_code": "5073",
+      "required_ra_count": 4,
+      "covered_ras": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "practical_pct": 60,
+      "oral_and_supervised_pct": 40,
+      "is_valid_expected": true,
+      "defect_type": "clean"
+    },
+    {
+      "syllabus_id": "SYL-OK-09",
+      "module_code": "5074",
+      "required_ra_count": 4,
+      "covered_ras": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "practical_pct": 60,
+      "oral_and_supervised_pct": 40,
+      "is_valid_expected": true,
+      "defect_type": "clean"
+    },
+    {
+      "syllabus_id": "SYL-DEF-08",
+      "module_code": "5074",
+      "required_ra_count": 4,
+      "covered_ras": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "practical_pct": 80,
+      "oral_and_supervised_pct": 20,
+      "is_valid_expected": false,
+      "defect_type": "insufficient_supervised_oral"
+    },
+    {
+      "syllabus_id": "SYL-OK-10",
+      "module_code": "5075",
+      "required_ra_count": 5,
+      "covered_ras": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "practical_pct": 60,
+      "oral_and_supervised_pct": 40,
+      "is_valid_expected": true,
+      "defect_type": "clean"
+    },
+    {
+      "syllabus_id": "SYL-DEF-06",
+      "module_code": "5072",
+      "required_ra_count": 6,
+      "covered_ras": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "practical_pct": 60,
+      "oral_and_supervised_pct": 40,
+      "is_valid_expected": false,
+      "defect_type": "missing_boe_ras"
+    },
+    {
+      "syllabus_id": "SYL-DEF-02",
+      "module_code": "5073",
+      "required_ra_count": 4,
+      "covered_ras": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "practical_pct": 70,
+      "oral_and_supervised_pct": 40,
+      "is_valid_expected": false,
+      "defect_type": "bad_weight_sum"
+    },
+    {
+      "syllabus_id": "SYL-OK-06",
+      "module_code": "5071",
+      "required_ra_count": 6,
+      "covered_ras": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "practical_pct": 60,
+      "oral_and_supervised_pct": 40,
+      "is_valid_expected": true,
+      "defect_type": "clean"
+    },
+    {
+      "syllabus_id": "SYL-DEF-01",
+      "module_code": "5072",
+      "required_ra_count": 6,
+      "covered_ras": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "practical_pct": 55,
+      "oral_and_supervised_pct": 35,
+      "is_valid_expected": false,
+      "defect_type": "bad_weight_sum"
+    },
+    {
+      "syllabus_id": "SYL-OK-03",
+      "module_code": "5073",
+      "required_ra_count": 4,
+      "covered_ras": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "practical_pct": 60,
+      "oral_and_supervised_pct": 40,
+      "is_valid_expected": true,
+      "defect_type": "clean"
+    },
+    {
+      "syllabus_id": "SYL-OK-01",
+      "module_code": "5071",
+      "required_ra_count": 6,
+      "covered_ras": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "practical_pct": 60,
+      "oral_and_supervised_pct": 40,
+      "is_valid_expected": true,
+      "defect_type": "clean"
+    },
+    {
+      "syllabus_id": "SYL-DEF-10",
+      "module_code": "5071",
+      "required_ra_count": 6,
+      "covered_ras": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "practical_pct": 78,
+      "oral_and_supervised_pct": 22,
+      "is_valid_expected": false,
+      "defect_type": "insufficient_supervised_oral"
+    },
+    {
+      "syllabus_id": "SYL-DEF-03",
+      "module_code": "5074",
+      "required_ra_count": 4,
+      "covered_ras": [
+        1,
+        2,
+        3
+      ],
+      "practical_pct": 60,
+      "oral_and_supervised_pct": 40,
+      "is_valid_expected": false,
+      "defect_type": "missing_boe_ras"
+    }
+  ]
+}

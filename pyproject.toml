@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fp-ia-coordinacion-claustro-kit"
+version = "1.0.0"
+description = "Kit reproducible de coordinación académica para el Curso de Especialización en IA y Big Data (RD 279/2021 y RD 497/2024): validador DAG de horarios 600h, nivelación de acceso Art. 13 y auditoría integral de RAs."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Alejandro Montejo de Luna"}]
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "matplotlib>=3.8",
+    "pydantic>=2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.scripts]
+fp-coord = "fp_coord_kit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]

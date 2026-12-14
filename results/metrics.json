@@ -1,0 +1,132 @@
+{
+  "program": "Curso de Especialización en IA y Big Data (600 h, 36 ECTS)",
+  "regulations": [
+    "RD 279/2021 (BOE-A-2021-7686)",
+    "RD 497/2024 (BOE-A-2024-10682)"
+  ],
+  "synthetic_disclaimer": "100% synthetic schedules, Art. 13 student cohort, and syllabi (seed=20261215).",
+  "tool1_schedules": {
+    "n_plans": 24,
+    "n_valid": 12,
+    "n_defective": 12,
+    "strategies": {
+      "total_hours_only_check": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 10,
+        "tn": 12,
+        "recall": 0.1667,
+        "precision": 1.0,
+        "fpr": 0.0,
+        "f1": 0.2858
+      },
+      "coordinator_dag_validator": {
+        "tp": 12,
+        "fp": 0,
+        "fn": 0,
+        "tn": 12,
+        "recall": 1.0,
+        "precision": 1.0,
+        "fpr": 0.0,
+        "f1": 1.0
+      }
+    },
+    "defective_categories": {
+      "bad_total_hours": 2,
+      "below_boe_module_minimum": 3,
+      "dag_prereq_violation": 4,
+      "term_lab_overload": 3
+    }
+  },
+  "tool2_leveling": {
+    "n_students": 90,
+    "readiness_threshold": 60,
+    "critical_bottleneck_threshold": 45,
+    "simulated_bridge_gain_points": 20,
+    "simulation_caveat": "Deterministic model applying +20 pts (capped at 100) on weak baseline pillars; not empirical cohort telemetry.",
+    "uniform_day1_start": {
+      "ready_count": 0,
+      "ready_pct": 0.0,
+      "critical_bottlenecks": 40,
+      "bottleneck_pct": 44.44
+    },
+    "diagnostic_bridge_tracks": {
+      "ready_count": 73,
+      "ready_pct": 81.11,
+      "critical_bottlenecks": 0,
+      "bottleneck_pct": 0.0
+    },
+    "by_access_title": {
+      "DAM": {
+        "n": 15,
+        "uniform_ready_pct": 0.0,
+        "bridge_ready_pct": 100.0,
+        "uniform_bottlenecks": 1,
+        "bridge_bottlenecks": 0
+      },
+      "DAW": {
+        "n": 15,
+        "uniform_ready_pct": 0.0,
+        "bridge_ready_pct": 100.0,
+        "uniform_bottlenecks": 5,
+        "bridge_bottlenecks": 0
+      },
+      "ASIR": {
+        "n": 15,
+        "uniform_ready_pct": 0.0,
+        "bridge_ready_pct": 100.0,
+        "uniform_bottlenecks": 4,
+        "bridge_bottlenecks": 0
+      },
+      "STI": {
+        "n": 15,
+        "uniform_ready_pct": 0.0,
+        "bridge_ready_pct": 80.0,
+        "uniform_bottlenecks": 8,
+        "bridge_bottlenecks": 0
+      },
+      "Mecatrónica Industrial": {
+        "n": 15,
+        "uniform_ready_pct": 0.0,
+        "bridge_ready_pct": 33.33,
+        "uniform_bottlenecks": 13,
+        "bridge_bottlenecks": 0
+      },
+      "Automatización y Robótica Industrial": {
+        "n": 15,
+        "uniform_ready_pct": 0.0,
+        "bridge_ready_pct": 73.33,
+        "uniform_bottlenecks": 9,
+        "bridge_bottlenecks": 0
+      }
+    }
+  },
+  "tool3_ra_audit": {
+    "n_syllabi": 20,
+    "n_compliant": 10,
+    "n_defective": 10,
+    "min_supervised_oral_pct": 30,
+    "strategies": {
+      "weight_sum_only_check": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 8,
+        "tn": 10,
+        "recall": 0.2,
+        "precision": 1.0,
+        "fpr": 0.0,
+        "f1": 0.3333
+      },
+      "full_ra_integrity_auditor": {
+        "tp": 10,
+        "fp": 0,
+        "fn": 0,
+        "tn": 10,
+        "recall": 1.0,
+        "precision": 1.0,
+        "fpr": 0.0,
+        "f1": 1.0
+      }
+    }
+  }
+}
